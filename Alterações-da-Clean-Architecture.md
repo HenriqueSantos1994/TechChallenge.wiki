@@ -1,4 +1,5 @@
-Welcome to the TechChallenge wiki!
+TechChallenge wiki
+
 Projeto separado em 4 módulos
 
 1. Domain
